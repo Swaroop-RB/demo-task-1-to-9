@@ -4,12 +4,11 @@ const getCourses = () => {
     return courses;
 };
 
-const addCourse = (course) => {
-    courses.push(course);
-    return course;
+const getCourseById = (id) => {
+    return courses.find(course => course.id === id);
 };
 
 module.exports = {
     getCourses,
-    addCourse
+    getCourseById
 };
